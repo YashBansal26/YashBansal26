@@ -1,0 +1,31 @@
+name: Update project showcase
+
+on:
+  schedule:
+    - cron: "30 0 * * *"   # every day, 6:00 AM IST
+  workflow_dispatch:         # run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  showcase:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Build cards and README section
+        run: python scripts/build_showcase.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+      - name: Commit if anything changed
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -A README.md assets/auto
+          if git commit -m "Update project showcase"; then
+            git push
+          fi
