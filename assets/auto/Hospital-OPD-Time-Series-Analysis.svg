@@ -5,7 +5,7 @@
 <text x="24" y="44" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="800" fill="#E6EDF3">Hospital OPD Time Series Analysis</text>
 
 <circle cx="30" cy="68" r="6" fill="#DA5B0B"/><text x="42" y="73" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E6EDF3">Jupyter Notebook</text>
-<text x="180" y="73" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">★ 0   ·   updated Nov 2026</text>
+<text x="180" y="73" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">★ 0   ·   updated Dec 2026</text>
 <text x="24" y="104" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#8B949E">This project forecasts hospital outpatient department</text><text x="24" y="126" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#8B949E">(OPD) demand and compares classical, machine-learning</text><text x="24" y="148" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#8B949E">and deep-learning time-series models. The main…</text>
 <text x="416" y="214" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11" fill="#8B949E">open repo →</text>
 </svg>
